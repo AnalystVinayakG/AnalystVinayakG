@@ -1,4 +1,21 @@
-## 👋 About Me<br><br>I’m a **Data Analyst** focused on turning raw data into clear, business-relevant insights.
+Hi, I'm Vinayak Ghatage 👋
+
+Data Analyst | L2 MIS Executive | Data Operations Specialist
+Transforming raw, high-volume data into automated MIS reports, interactive Power BI dashboards, and actionable business insights.
+
+🛠️ Core Tech Stack
+
+• Querying & Databases: SQL (Joins, CTEs, Subqueries, Window Functions), MySQL
+• BI & Visualization: Microsoft Power BI (DAX, Data Modeling, KPI Dashboards), Matplotlib
+• Reporting & Spreadsheets: Advanced Excel (Pivot Tables, XLOOKUP/VLOOKUP, Automated MIS)
+• Programming & Analysis: Python (Pandas, NumPy, Scikit-learn)
+
+📌 Featured Projects
+
+• Coffee Sales Dashboard: Interactive BI dashboard tracking revenue trends, product performance, and peak sales hours.
+• Retail Sales Analysis: End-to-end sales data exploration identifying category profitability and customer buying patterns.
+• Customer Churn Analysis: Predictive and exploratory analysis pinpointing key churn drivers and retention opportunities.
+• Flipkart Review Analysis: Customer sentiment and rating breakdown using Python to uncover product feedback trends.
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Vinayak Ghatage) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/vinayak_ghatage1) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]([https://linkedin.com/in/Vinayak Ghatage](https://www.linkedin.com/in/vinayak-ghatage-1b3a741bb/)) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Vinayak B Ghatage) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vghatage59@gmail.com) 
